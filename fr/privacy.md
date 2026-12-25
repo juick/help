@@ -12,9 +12,9 @@ Collecte et utilisation des informations
 
 Pour améliorer votre expérience sur Juick, nous pouvons vous demander de fournir certaines informations personnelles, notamment votre nom et votre adresse e-mail. Ces informations servent à vous contacter ou à vous identifier.
 
-Vous pouvez contrôler les informations que nous collectons à votre sujet en limitant les informations de votre profil, en les tenant à jour, en modifiant vos préférences de cookies ou en [nous contactant](/en/contacts).
+Vous pouvez contrôler les informations que nous collectons à votre sujet en limitant les informations de votre profil, en les tenant à jour, en modifiant vos préférences de cookies ou en [nous contactant](contacts).
 
-Nous conservons et utilisons vos informations comme décrit dans cette politique, mais, sauf obligation légale, nous supprimerons l'intégralité de votre profil dans les 90 jours suivant votre demande. [Contactez-nous](/en/contacts) si vous souhaitez supprimer vos données.
+Nous conservons et utilisons vos informations comme décrit dans cette politique, mais, sauf obligation légale, nous supprimerons l'intégralité de votre profil dans les 90 jours suivant votre demande. [Contactez-nous](contacts) si vous souhaitez supprimer vos données.
 
 Données de journal
 ------
@@ -56,4 +56,4 @@ Nous pouvons mettre à jour cette politique de temps à autre. Nous vous conseil
 Nous contacter
 ------
 
-Si vous avez des questions ou des suggestions concernant notre politique de confidentialité, n'hésitez pas à [nous contacter](/en/contacts).
+Si vous avez des questions ou des suggestions concernant notre politique de confidentialité, n'hésitez pas à [nous contacter](contacts).

@@ -5,16 +5,16 @@ This page is used to inform website visitors regarding our policies with the col
 
 If you choose to use Juick, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect are used for providing and improving Juick. We will not use or share your information with anyone except as described in this Privacy Policy.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at https://juick.com/help/en/tos, unless otherwise defined in this Privacy Policy.
+The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible [here](tos), unless otherwise defined in this Privacy Policy.
 
 Information Collection and Use
 ------
 
 For a better experience while using Juick, we may require you to provide us with certain personally identifiable information, including but not limited to your name and email address. The information that we collect will be used to contact or identify you.
 
-You can control the information we collect about you by limiting what information is in your profile, by keeping your information current, by changing your cookie preferences, or by [contacting us](/contacts).
+You can control the information we collect about you by limiting what information is in your profile, by keeping your information current, by changing your cookie preferences, or by [contacting us](contacts).
 
-We retain and use your information as described in this Privacy Policy, but barring legal requirements, we will delete your full profile within 90 days of your request. [Contact us](/contacts) if you want to delete your data.
+We retain and use your information as described in this Privacy Policy, but barring legal requirements, we will delete your full profile within 90 days of your request. [Contact us](contacts) if you want to delete your data.
 
 Log Data
 ------
@@ -56,4 +56,4 @@ We may update our Privacy Policy from time to time. Thus, we advise you to revie
 Contact Us
 ------
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to [contact us](/contacts).
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to [contact us](contacts).

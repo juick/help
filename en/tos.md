@@ -13,4 +13,4 @@ You are responsible for all activities that occur with your account.
 Privacy Statement
 ---
 
-Our handling of personal information is described in the [Privacy Policy](/privacy).
+Our handling of personal information is described in the [Privacy Policy](privacy).

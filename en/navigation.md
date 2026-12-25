@@ -1,2 +1,2 @@
-[Terms Of Service](/tos)
-[Contacts](/contacts)
+[Terms Of Service](tos)
+[Contacts](contacts)
